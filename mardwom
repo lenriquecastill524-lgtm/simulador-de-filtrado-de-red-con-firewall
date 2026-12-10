@@ -1,0 +1,4 @@
+Práctica de Firewall: Simulador de Filtrado de IP en PythonEste
+repositorio contiene un script básico en Python que simula la lógica de un Firewall
+evaluando direcciones IP de origen mediante una lista negra para autorizar o denegar el tráfico de red
+nstrucciones de EjecuciónClona este repositorio o descarga el archivo fuente:
